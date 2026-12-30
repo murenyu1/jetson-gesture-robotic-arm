@@ -1,0 +1,5 @@
+PyQt5>=5.15
+opencv-python>=4.7
+numpy>=1.23
+torch>=2.0
+mediapipe>=0.10

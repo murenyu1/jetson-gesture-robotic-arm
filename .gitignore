@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# YOLOv5 repo, weights & datasets
+yolov5/
+weights/
+*.pt
+*.onnx
+*.task
+runs/
+datasets/
+dataset*/
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
